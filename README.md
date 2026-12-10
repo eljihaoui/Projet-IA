@@ -11,12 +11,12 @@ uv sync --locked
 uv run projet-ia
 ```
 
-Pour vérifier la version de Python et l’environnement utilisé, exécutez `uv run python work/main.py`.
+Pour vérifier la version de Python et l’environnement utilisé, exécutez `uv run python src/main.py`.
 
 ## Notebooks
 
 Ouvrez les notebooks dans un éditeur compatible avec Jupyter et sélectionnez l’interpréteur Python de `.venv` comme noyau.
 
-1. [Test de l’installation](work/test_installation.ipynb)
-2. [Bases de Python](work/02_Bases_Python.ipynb)
-3. [Classes et objets](work/03_POO_Classes.ipynb)
+1. [Test de l’installation](notebooks/test_installation.ipynb)
+2. [Bases de Python](notebooks/02_Bases_Python.ipynb)
+3. [Classes et objets](notebooks/03_POO_Classes.ipynb)
