@@ -1,0 +1,22 @@
+[project]
+name = "projet-ia"
+version = "0.1.0"
+description = "Exercices d’initiation à Python et à la programmation orientée objet."
+readme = "README.md"
+authors = [
+    { name = "Mohamed EL JIHAOUI", email = "eljihaoui@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+projet-ia = "projet_ia:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
